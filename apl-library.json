@@ -3,7 +3,7 @@
  "package": "yappi",
  "version": "1.0.0",
  "title": "مكتبة yappi للغة APL",
- "description": "مكتبة yappi للغة APL. كلمات عربية للغة APL تلف حزمة yappi.",
+ "description": "قياس أداء الشيفرة متعددة الخيوط بأسماء عربية: الإحصاءات والملفّات.",
  "entry": "yappi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
